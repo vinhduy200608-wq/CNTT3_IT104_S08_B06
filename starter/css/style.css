@@ -1,0 +1,150 @@
+
+/* Đèn Đom Đóm - kiểu của trang */
+
+/* 1. Đặt lại mặc định */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 2. Kiểu chung cho trang */
+body {
+  font-family: 'Noto Sans', Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #2a2620;
+  background-color: #faf6ee;
+}
+
+/* 3. Phần đầu trang */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 0.75rem 1rem;
+  border-bottom: 3px solid #f4b400;
+  background-color: #ffffff;
+}
+
+/* 4. Tên cửa hàng */
+.site-name {
+  font-family: Quicksand, Arial, sans-serif;
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: #1d3557;
+}
+
+/* 5. Thanh điều hướng */
+nav a {
+  margin-right: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #1d3557;
+}
+
+/* 6. Nội dung chính */
+main {
+  width: 90%;
+  margin: 0 auto;
+}
+
+/* 7. Các mục nội dung */
+section {
+  margin-top: 2rem;
+}
+
+h2 {
+  margin-bottom: 1rem;
+  font-family: Quicksand, Arial, sans-serif;
+  font-size: 1.5rem;
+  color: #1d3557;
+}
+
+/* 8. Phần giới thiệu */
+.intro {
+  padding: 1.5rem 1.25rem;
+  border-radius: 12px;
+  background-color: #fff3d1;
+}
+
+.intro-title {
+  font-family: Quicksand, Arial, sans-serif;
+  font-size: 1.75rem;
+  line-height: 1.3;
+  color: #1d3557;
+}
+
+.intro-text {
+  margin-top: 0.5rem;
+  font-size: 1.125rem;
+}
+
+/* 9. Danh sách lý do */
+.reason-list {
+  padding-left: 1.25rem;
+}
+
+/* 10. Chân trang */
+footer {
+  width: 90%;
+  margin: 2rem auto 0;
+  padding: 1rem 0;
+  font-size: 0.875rem;
+  color: #625b51;
+}
+
+/* 11. Thẻ sản phẩm */
+.product-card {
+  position: relative;
+  width: 21rem;
+  margin: 0 auto 1.5rem;
+  padding: 1.25rem;
+  border: 1px solid #e6dfd2;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(29, 53, 87, 0.15);
+  background-color: #ffffff;
+}
+
+/* 12. Tên sản phẩm */
+.product-name {
+  margin-top: 0.75rem;
+  font-family: Quicksand, Arial, sans-serif;
+  font-size: 1.25rem;
+  color: #1d3557;
+}
+
+/* 13. Mô tả sản phẩm */
+.product-desc {
+  margin: 0.25rem 0 0.75rem;
+  font-size: 0.9375rem;
+  color: #625b51;
+}
+
+/* 14. Giá cũ */
+.price-old {
+  font-size: 0.9375rem;
+  text-decoration: line-through;
+  color: #625b51;
+}
+
+/* 15. Giá bán */
+.price {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #b42318;
+}
+
+/* 16. Nhãn SALE */
+.badge {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  margin: 0;
+  padding: 0.25rem 0.625rem;
+  border-radius: 1rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #b42318;
+}
